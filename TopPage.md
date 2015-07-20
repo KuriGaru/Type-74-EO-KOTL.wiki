@@ -1,4 +1,4 @@
-#**74식 전자 관측의 KOTL(KOrean TransLated ver.)**
+##74식 전자 관측의 KOTL(KOrean TransLated ver.)
 ----
 1차 제작자 페이지 : https://github.com/andanteyk/ElectronicObserver
 
@@ -12,6 +12,6 @@
 
 본 페이지는 단순히 74식 전자 관측의의 기능을 알리기 위한 페이지로서, 소스 코드 등은 제공하지 않습니다.
 
-#실장된 기능
+###실장된 기능
 ----
 
