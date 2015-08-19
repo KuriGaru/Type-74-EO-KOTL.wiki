@@ -16,7 +16,7 @@
 * 기능
     * [설정](Config)
     * [레코드](Record)
-    * [알림](Notification)
+    * [알림](알림)
 * 기타
     * [설치](Install)
     * [Changelog](ChangeLog)
