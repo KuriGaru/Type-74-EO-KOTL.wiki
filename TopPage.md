@@ -14,4 +14,4 @@
 
 ###실장된 기능
 ----
-![11](http://tinypic.com/view.php?pic=2ugkrgi&s=8)
+![11](http://oi62.tinypic.com/2ugkrgi.jpg)
