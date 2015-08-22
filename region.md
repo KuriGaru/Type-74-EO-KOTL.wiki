@@ -3,7 +3,7 @@
 ![](http://i58.tinypic.com/33er3w9.png)   
 **1.**브라우저 메뉴에서 ①캐쉬를 삭제, ②지역 쿠키를 설정'을 선택한다.   
     
-[](http://i57.tinypic.com/4l0lrb.png)    
+![](http://i57.tinypic.com/4l0lrb.png)    
 **2.**파일-설정을 선택한다.   
     
 ![](http://i57.tinypic.com/2uqkn6h.png)     
