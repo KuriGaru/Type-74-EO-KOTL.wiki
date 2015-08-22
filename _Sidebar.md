@@ -23,3 +23,4 @@
     * [FAQ](FAQ)
     * [실장 계획](UpcomingFeatures)
     * [그 외](Other)
+    * [지역 오류가 뜰 때](region)
